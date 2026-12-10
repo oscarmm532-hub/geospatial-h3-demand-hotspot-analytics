@@ -12,7 +12,7 @@ flowchart LR
 ```
 
 ## Geospatial Demand & Hotspot Report
-![Geospatial Hexagonal Hotspot Report](<img width="440" height="206" alt="image" src="https://github.com/user-attachments/assets/dd75ef7f-717c-47d7-bf90-7ebb3eaa40cf" />
+(<img width="440" height="206" alt="image" src="https://github.com/user-attachments/assets/dd75ef7f-717c-47d7-bf90-7ebb3eaa40cf" />
 )
 
 ## Project Structure
