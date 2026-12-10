@@ -12,7 +12,8 @@ flowchart LR
 ```
 
 ## Geospatial Demand & Hotspot Report
-![Geospatial Hexagonal Hotspot Report](geospatial_hotspot_report.png)
+![Geospatial Hexagonal Hotspot Report](<img width="440" height="206" alt="image" src="https://github.com/user-attachments/assets/dd75ef7f-717c-47d7-bf90-7ebb3eaa40cf" />
+)
 
 ## Project Structure
 * `src/geospatial_hex_hotspots.py` — Simulates 14,000 metropolitan mobility requests across multi-centric demand hubs, converts WGS84 coordinates into uniform axial hexagonal cells, computes pairwise spatial weight matrices and local Getis-Ord $G_i^*$ z-scores, and renders `geospatial_hotspot_report.png`.
